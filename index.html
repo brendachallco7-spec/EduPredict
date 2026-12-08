@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduPredict: sistema inteligente para analizar y predecir el rendimiento académico mediante Machine Learning.">
+
+    <title>EduPredict | Inteligencia académica</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">E</span>
+                <span>EduPredict</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#proyecto">Proyecto</a>
+                <a href="#datos">Datos</a>
+                <a href="#metodologia">Metodología</a>
+                <a href="#evaluacion">Evaluación</a>
+                <a href="#probar" class="nav-button">Probar modelo</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SECCIÓN PRINCIPAL -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <span class="section-tag">MACHINE LEARNING APLICADO A LA EDUCACIÓN</span>
+
+                <h1>
+                    Comprende el rendimiento académico.
+                    <span>Anticípate al futuro.</span>
+                </h1>
+
+                <p>
+                    EduPredict es un proyecto de inteligencia artificial
+                    que utiliza Machine Learning para analizar información
+                    académica y estimar el nivel de rendimiento de los estudiantes.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#probar" class="btn btn-primary">
+                        Explorar predicción
+                    </a>
+
+                    <a href="#proyecto" class="btn btn-secondary">
+                        Conocer el proyecto
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <span class="visual-icon">EP</span>
+                    <p class="visual-label">Análisis inteligente</p>
+                    <h2>EduPredict</h2>
+                    <p class="visual-description">
+                        Datos que ayudan a comprender el aprendizaje.
+                    </p>
+
+                    <div class="level-indicators">
+                        <div class="level-item">
+                            <span class="level-dot bajo"></span>
+                            <span>Bajo</span>
+                        </div>
+
+                        <div class="level-item">
+                            <span class="level-dot medio"></span>
+                            <span>Medio</span>
+                        </div>
+
+                        <div class="level-item">
+                            <span class="level-dot alto"></span>
+                            <span>Alto</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INDICADORES DEL PROYECTO -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <span class="stat-number">395</span>
+                <span class="stat-label">Registros académicos</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-number">15</span>
+                <span class="stat-label">Variables de entrada</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-number">88.61%</span>
+                <span class="stat-label">Exactitud en prueba</span>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-number">89.22%</span>
+                <span class="stat-label">F1 Macro en prueba</span>
+            </div>
+        </section>
+
+        <!-- PROBLEMA Y OBJETIVO -->
+        <section id="proyecto" class="content-section">
+            <div class="section-heading">
+                <span class="section-tag">01 — EL PROYECTO</span>
+                <h2>¿Qué es EduPredict?</h2>
+                <p>
+                    Una propuesta tecnológica orientada al análisis
+                    del rendimiento académico mediante datos y aprendizaje automático.
+                </p>
+            </div>
+
+            <div class="info-grid">
+                <article class="info-card">
+                    <h3>El problema</h3>
+                    <p>
+                        Identificar oportunamente los factores relacionados
+                        con el desempeño académico puede ser complicado
+                        cuando se analizan muchos datos de estudiantes.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <h3>Nuestro objetivo</h3>
+                    <p>
+                        Desarrollar un modelo de clasificación que estime
+                        el nivel de rendimiento académico en las categorías
+                        Bajo, Medio y Alto.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <h3>La propuesta</h3>
+                    <p>
+                        Utilizar Machine Learning para procesar variables
+                        académicas y generar una predicción que sirva como
+                        apoyo al análisis educativo.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- DATOS -->
+        <section id="datos" class="content-section alternate-section">
+            <div class="section-heading">
+                <span class="section-tag">02 — COMPRENSIÓN DE LOS DATOS</span>
+                <h2>Los datos detrás del modelo</h2>
+                <p>
+                    El modelo fue desarrollado utilizando el conjunto
+                    de datos Student Performance de la Universidad de California, Irvine (UCI).
+                </p>
+            </div>
+
+            <div class="data-panel">
+                <div>
+                    <span class="data-label">Fuente de información</span>
+                    <h3>UCI Machine Learning Repository</h3>
+                    <p>
+                        Student Performance — conjunto correspondiente
+                        al rendimiento en Matemáticas.
+                    </p>
+                    <a
+                        href="https://archive.ics.uci.edu/dataset/320/student+performance"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Consultar dataset original →
+                    </a>
+                </div>
+
+                <div class="data-facts">
+                    <div>
+                        <strong>395</strong>
+                        <span>Estudiantes</span>
+                    </div>
+                    <div>
+                        <strong>33</strong>
+                        <span>Columnas originales</span>
+                    </div>
+                    <div>
+                        <strong>15</strong>
+                        <span>Variables seleccionadas</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- METODOLOGÍA CRISP-ML(Q) -->
+        <section id="metodologia" class="content-section">
+            <div class="section-heading">
+                <span class="section-tag">03 — METODOLOGÍA</span>
+                <h2>Del dato a la predicción</h2>
+                <p>
+                    El desarrollo de EduPredict sigue el enfoque CRISP-ML(Q),
+                    que permite organizar el ciclo de vida de un proyecto
+                    de Machine Learning considerando la calidad del modelo.
+                </p>
+            </div>
+
+            <div class="method-grid">
+
+                <!-- FASE 1 -->
+                <article class="method-card">
+                    <span>01</span>
+                    <h3>Comprensión del negocio y los datos</h3>
+                    <p>
+                        Se identificó la necesidad de desarrollar una
+                        herramienta experimental para estimar el rendimiento
+                        académico de los estudiantes.
+                    </p>
+                    <ul>
+                        <li>Fuente: UCI Student Performance.</li>
+                        <li>395 registros de estudiantes.</li>
+                        <li>33 columnas originales.</li>
+                        <li>Variable objetivo: calificación final G3.</li>
+                    </ul>
+                </article>
+
+                <!-- FASE 2 -->
+                <article class="method-card">
+                    <span>02</span>
+                    <h3>Preparación de los datos</h3>
+                    <p>
+                        Se revisó la calidad del conjunto y se prepararon
+                        las variables para el entrenamiento del algoritmo.
+                    </p>
+                    <ul>
+                        <li>Se verificó la ausencia de valores faltantes y duplicados.</li>
+                        <li>Se seleccionaron 15 variables de entrada.</li>
+                        <li>Se codificaron las variables categóricas mediante One-Hot Encoding.</li>
+                        <li>Se dividieron los datos en 80 % para entrenamiento y 20 % para prueba.</li>
+                        <li>Se definieron tres categorías: Bajo, Medio y Alto.</li>
+                    </ul>
+                </article>
+
+                <!-- FASE 3 -->
+                <article class="method-card">
+                    <span>03</span>
+                    <h3>Modelado</h3>
+                    <p>
+                        Se entrenó un modelo supervisado de clasificación
+                        utilizando el algoritmo Random Forest.
+                    </p>
+                    <ul>
+                        <li>300 árboles de decisión.</li>
+                        <li>Clasificación multiclase.</li>
+                        <li>Balanceo de clases mediante class_weight.</li>
+                        <li>Semilla aleatoria 42 para reproducibilidad.</li>
+                    </ul>
+                </article>
+
+                <!-- FASE 4 -->
+                <article class="method-card">
+                    <span>04</span>
+                    <h3>Evaluación</h3>
+                    <p>
+                        Se evaluó el comportamiento del modelo utilizando
+                        datos que no participaron en el entrenamiento.
+                    </p>
+                    <ul>
+                        <li>79 registros en el conjunto de prueba.</li>
+                        <li>Accuracy: 88.61 %.</li>
+                        <li>F1 Macro: 89.22 %.</li>
+                        <li>Validación cruzada estratificada de 5 particiones.</li>
+                        <li>Análisis de la matriz de confusión.</li>
+                    </ul>
+                </article>
+
+                <!-- FASE 5 -->
+                <article class="method-card">
+                    <span>05</span>
+                    <h3>Despliegue</h3>
+                    <p>
+                        El modelo entrenado se integró en una aplicación web
+                        experimental para permitir realizar predicciones.
+                    </p>
+                    <ul>
+                        <li>Exportación del modelo a formato JSON.</li>
+                        <li>Implementación de la predicción en JavaScript.</li>
+                        <li>Formulario con 15 variables de entrada.</li>
+                        <li>Visualización de categorías y probabilidades.</li>
+                        <li>Generación de recomendaciones mediante reglas.</li>
+                    </ul>
+                </article>
+
+                <!-- FASE 6 -->
+                <article class="method-card">
+                    <span>06</span>
+                    <h3>Monitoreo y mantenimiento</h3>
+                    <p>
+                        Se plantea realizar un seguimiento de la calidad
+                        del modelo para identificar posibles necesidades
+                        de actualización.
+                    </p>
+                    <ul>
+                        <li>Revisar periódicamente las métricas de evaluación.</li>
+                        <li>Observar posibles cambios en los datos de entrada.</li>
+                        <li>Considerar un nuevo entrenamiento con datos adecuados y actualizados.</li>
+                        <li>Revisar la pertinencia de las predicciones y su uso responsable.</li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- MODELO -->
+        <section id="modelo" class="content-section alternate-section">
+            <div class="section-heading">
+                <span class="section-tag">04 — MODELO DE MACHINE LEARNING</span>
+                <h2>Random Forest Classifier</h2>
+                <p>
+                    Se utiliza un algoritmo de aprendizaje supervisado
+                    que combina múltiples árboles de decisión para
+                    clasificar el rendimiento académico.
+                </p>
+            </div>
+
+            <div class="model-panel">
+                <div class="model-feature">
+                    <strong>300</strong>
+                    <span>Árboles de decisión</span>
+                </div>
+
+                <div class="model-feature">
+                    <strong>3</strong>
+                    <span>Categorías de predicción</span>
+                </div>
+
+                <div class="model-feature">
+                    <strong>80 / 20</strong>
+                    <span>División entrenamiento y prueba</span>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <div class="category-card category-bajo">
+                    <span class="category-symbol">●</span>
+                    <h3>Bajo</h3>
+                    <p>Calificación final de 0 a 9.</p>
+                </div>
+
+                <div class="category-card category-medio">
+                    <span class="category-symbol">●</span>
+                    <h3>Medio</h3>
+                    <p>Calificación final de 10 a 13.</p>
+                </div>
+
+                <div class="category-card category-alto">
+                    <span class="category-symbol">●</span>
+                    <h3>Alto</h3>
+                    <p>Calificación final de 14 a 20.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVALUACIÓN -->
+        <section id="evaluacion" class="content-section">
+            <div class="section-heading">
+                <span class="section-tag">05 — EVALUACIÓN</span>
+                <h2>¿Qué tan bien funciona el modelo?</h2>
+                <p>
+                    Se evaluó el modelo con un conjunto de prueba independiente,
+                    que permitió analizar su capacidad para clasificar el
+                    rendimiento académico de los estudiantes.
+                </p>
+            </div>
+
+            <!-- MÉTRICAS PRINCIPALES -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">88.61%</span>
+                    <span class="stat-label">Accuracy</span>
+                    <p>
+                        Proporción de predicciones correctas sobre el total
+                        de registros evaluados.
+                    </p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-number">89.22%</span>
+                    <span class="stat-label">F1 Macro</span>
+                    <p>
+                        Promedio del F1 de las tres categorías,
+                        dando el mismo peso a cada una.
+                    </p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-number">70 / 79</span>
+                    <span class="stat-label">Predicciones correctas</span>
+                    <p>
+                        El modelo clasificó correctamente 70 registros
+                        del conjunto de prueba.
+                    </p>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-number">85.97%</span>
+                    <span class="stat-label">Validación cruzada</span>
+                    <p>
+                        Promedio de F1 Macro obtenido en cinco particiones
+                        de validación cruzada.
+                    </p>
+                </div>
+            </div>
+
+            <!-- INTERPRETACIÓN -->
+            <div class="evaluation-explanation">
+                <h3>Interpretación de los resultados</h3>
+                <p>
+                    El valor de Accuracy indica que el modelo acertó en
+                    aproximadamente el 88.61 % de los casos evaluados.
+                    Por su parte, el F1 Macro de 89.22 % refleja el equilibrio
+                    entre precisión y recuperación de las tres categorías.
+                </p>
+                <p>
+                    La validación cruzada obtuvo un promedio de F1 Macro
+                    de 85.97 %, lo que permite observar el comportamiento
+                    del modelo en diferentes particiones de los datos
+                    de entrenamiento.
+                </p>
+                <p>
+                    Estos resultados corresponden al conjunto de datos
+                    utilizado y no garantizan el mismo desempeño con
+                    estudiantes de otros contextos educativos.
+                </p>
+            </div>
+
+            <!-- MATRIZ DE CONFUSIÓN -->
+            <div class="evaluation-visual">
+                <div class="section-heading">
+                    <span class="section-tag">ANÁLISIS 01</span>
+                    <h3>Matriz de confusión</h3>
+                    <p>
+                        Permite comparar las categorías reales con las
+                        categorías predichas por el modelo.
+                    </p>
+                </div>
+
+                <div class="evaluation-image">
+                    <img
+                        src="resultados/matriz_confusion.png"
+                        alt="Matriz de confusión del modelo EduPredict"
+                    >
+                </div>
+
+                <p class="evaluation-note">
+                    Las filas representan las categorías reales y las
+                    columnas las categorías predichas. Los valores de la
+                    diagonal corresponden a las clasificaciones correctas.
+                </p>
+            </div>
+
+            <!-- MÉTRICAS POR CATEGORÍA -->
+            <div class="evaluation-visual">
+                <div class="section-heading">
+                    <span class="section-tag">ANÁLISIS 02</span>
+                    <h3>Rendimiento por categoría</h3>
+                    <p>
+                        Se analiza el comportamiento del modelo para
+                        Bajo, Medio y Alto mediante precisión, recall y F1.
+                    </p>
+                </div>
+
+                <div class="evaluation-image">
+                    <img
+                        src="resultados/metricas_categorias.png"
+                        alt="Gráfico de métricas por categoría de rendimiento"
+                    >
+                </div>
+
+                <p class="evaluation-note">
+                    Las métricas permiten identificar qué tan bien reconoce
+                    el modelo cada nivel de rendimiento académico.
+                </p>
+            </div>
+
+            <!-- CONCLUSIÓN -->
+            <div class="evaluation-conclusion">
+                <h3>Conclusión de la evaluación</h3>
+                <p>
+                    Los resultados muestran un desempeño experimental
+                    favorable del clasificador Random Forest en los datos
+                    de prueba. Sin embargo, es importante considerar el
+                    origen portugués del conjunto de datos y que el modelo
+                    todavía no ha sido validado con estudiantes de Bolivia.
+                </p>
+            </div>
+        </section>
+
+        <!-- EXPERIMENTAR -->
+        <section id="probar" class="content-section experiment-section">
+            <div class="section-heading">
+                <span class="section-tag">06 — EXPERIMENTACIÓN</span>
+                <h2>Experimenta con EduPredict</h2>
+                <p>
+                    Ingresa información académica y familiar del estudiante
+                    para explorar una predicción experimental de su rendimiento.
+                </p>
+            </div>
+
+            <div class="experiment-container">
+
+                <div class="experiment-intro">
+                    <span class="placeholder-icon">EP</span>
+                    <div>
+                        <h3>Predicción del rendimiento académico</h3>
+                        <p>
+                            Completa los siguientes datos. El modelo analizará
+                            15 variables para estimar el nivel de rendimiento.
+                        </p>
+                    </div>
+                </div>
+
+                <form id="form-prediccion">
+
+                    <!-- IDENTIFICACIÓN -->
+                    <div class="form-group-section">
+                        <h3>01. Identificación</h3>
+                        <p>Este dato es opcional y solo sirve para identificar el resultado.</p>
+
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="nombre_estudiante">Nombre del estudiante (opcional)</label>
+                                <input
+                                    type="text"
+                                    id="nombre_estudiante"
+                                    placeholder="Ej. Estudiante 01"
+                                >
+                            </div>
+
+                            <div class="form-field">
+                                <label for="age">Edad</label>
+                                <input
+                                    type="number"
+                                    id="age"
+                                    name="age"
+                                    min="15"
+                                    max="22"
+                                    placeholder="Ej. 17"
+                                    required
+                                >
+                                <small class="field-hint">
+                                    Edad permitida: entre 15 y 22 años, según el conjunto de datos utilizado para entrenar el modelo.
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- INFORMACIÓN FAMILIAR -->
+                    <div class="form-group-section">
+                        <h3>02. Información familiar</h3>
+
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="Medu">Nivel educativo de la madre</label>
+                                <select id="Medu" name="Medu" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="0">Sin estudios</option>
+                                    <option value="1">Educación primaria</option>
+                                    <option value="2">Educación básica (5.º a 9.º)</option>
+                                    <option value="3">Educación secundaria</option>
+                                    <option value="4">Educación superior</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="Fedu">Nivel educativo del padre</label>
+                                <select id="Fedu" name="Fedu" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="0">Sin estudios</option>
+                                    <option value="1">Educación primaria</option>
+                                    <option value="2">Educación básica (5.º a 9.º)</option>
+                                    <option value="3">Educación secundaria</option>
+                                    <option value="4">Educación superior</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="schoolsup">¿Recibe apoyo educativo adicional?</label>
+                                <select id="schoolsup" name="schoolsup" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="yes">Sí</option>
+                                    <option value="no">No</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="famsup">¿Recibe apoyo educativo familiar?</label>
+                                <select id="famsup" name="famsup" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="yes">Sí</option>
+                                    <option value="no">No</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- HÁBITOS Y ENTORNO -->
+                    <div class="form-group-section">
+                        <h3>03. Hábitos y entorno del estudiante</h3>
+
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="studytime">Tiempo de estudio semanal</label>
+                                <select id="studytime" name="studytime" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="1">Menos de 2 horas</option>
+                                    <option value="2">Entre 2 y 5 horas</option>
+                                    <option value="3">Entre 5 y 10 horas</option>
+                                    <option value="4">Más de 10 horas</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="traveltime">Tiempo de traslado al centro educativo</label>
+                                <select id="traveltime" name="traveltime" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="1">Menos de 15 minutos</option>
+                                    <option value="2">Entre 15 y 30 minutos</option>
+                                    <option value="3">Entre 30 y 60 minutos</option>
+                                    <option value="4">Más de 60 minutos</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="failures">Cantidad de asignaturas reprobadas anteriormente</label>
+                                <select id="failures" name="failures" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="0">Ninguna</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3 o más</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="absences">Cantidad de inasistencias</label>
+                                <input
+                                    type="number"
+                                    id="absences"
+                                    name="absences"
+                                    min="0"
+                                    max="93"
+                                    placeholder="Ej. 5"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-field">
+                                <label for="paid">¿Recibe clases particulares pagadas?</label>
+                                <select id="paid" name="paid" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="yes">Sí</option>
+                                    <option value="no">No</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="activities">¿Participa en actividades extracurriculares?</label>
+                                <select id="activities" name="activities" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="yes">Sí</option>
+                                    <option value="no">No</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="higher">¿Desea continuar estudios superiores?</label>
+                                <select id="higher" name="higher" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="yes">Sí</option>
+                                    <option value="no">No</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="internet">¿Tiene acceso a Internet en casa?</label>
+                                <select id="internet" name="internet" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="yes">Sí</option>
+                                    <option value="no">No</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RENDIMIENTO PREVIO -->
+                    <div class="form-group-section">
+                        <h3>04. Rendimiento académico previo</h3>
+                        <p>
+                            Registra las calificaciones de las dos evaluaciones anteriores,
+                            utilizando una escala de 0 a 20.
+                        </p>
+
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="G1">Calificación de la primera evaluación (G1)</label>
+                                <input
+                                    type="number"
+                                    id="G1"
+                                    name="G1"
+                                    min="0"
+                                    max="20"
+                                    step="1"
+                                    placeholder="Ej. 12"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-field">
+                                <label for="G2">Calificación de la segunda evaluación (G2)</label>
+                                <input
+                                    type="number"
+                                    id="G2"
+                                    name="G2"
+                                    min="0"
+                                    max="20"
+                                    step="1"
+                                    placeholder="Ej. 15"
+                                    required
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ACCIONES -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">
+                            Analizar rendimiento
+                        </button>
+
+                        <button type="reset" class="btn-secondary">
+                            Limpiar formulario
+                        </button>
+                    </div>
+
+                </form>
+
+                <!-- RESULTADO DE LA PREDICCIÓN -->
+                <div id="resultado-prediccion" class="prediction-result" hidden>
+                </div>
+
+                <p class="experiment-disclaimer">
+                    Esta herramienta tiene fines académicos y experimentales.
+                    Sus resultados no constituyen una evaluación definitiva del estudiante.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- MONITOREO -->
+        <section id="monitoreo" class="content-section alternate-section">
+            <div class="section-heading">
+                <span class="section-tag">07 — CALIDAD Y MONITOREO</span>
+                <h2>Un modelo que debe evolucionar</h2>
+                <p>
+                    La calidad de las predicciones requiere seguimiento,
+                    revisión periódica y actualización cuando los datos
+                    o las condiciones educativas cambien.
+                </p>
+            </div>
+
+            <div class="info-grid">
+                <article class="info-card">
+                    <h3>Seguimiento</h3>
+                    <p>Revisar periódicamente las métricas y el comportamiento de las predicciones.</p>
+                </article>
+
+                <article class="info-card">
+                    <h3>Actualización</h3>
+                    <p>Considerar un nuevo entrenamiento cuando se disponga de datos adecuados y actualizados.</p>
+                </article>
+
+                <article class="info-card">
+                    <h3>Uso responsable</h3>
+                    <p>Las predicciones son orientativas y no deben sustituir la evaluación ni el criterio docente.</p>
+                </article>
+            </div>
+
+            <p class="evaluation-note">
+                <strong>Limitación:</strong> el conjunto utilizado procede
+                de estudiantes de Portugal. El rendimiento del modelo no
+                demuestra por sí solo que sus predicciones sean válidas
+                para estudiantes de Bolivia.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <a href="#inicio" class="logo footer-logo">
+            <span class="logo-icon">E</span>
+            <span>EduPredict</span>
+        </a>
+
+        <p>
+            Proyecto académico de Machine Learning aplicado a la educación.
+        </p>
+
+        <span>© 2026 EduPredict — Todos los derechos reservados.</span>
+    </footer>
+
+</body>
+</html>
