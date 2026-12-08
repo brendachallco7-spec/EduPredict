@@ -1636,3 +1636,49 @@ img {
         font-size: 22px;
     }
 }
+/* ========================================
+   CASOS DE PRUEBA PRECARGADOS
+======================================== */
+
+.example-cases {
+    margin: 25px 0;
+}
+
+.example-cases-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.example-cases-grid button {
+    cursor: pointer;
+}
+
+#mensaje-ejemplo {
+    margin-top: 12px;
+}
+/* Botones de casos de prueba */
+.example-cases-grid .btn-secondary {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    color: var(--azul-oscuro);
+}
+/* BOTONES DE CASOS DE PRUEBA */
+
+.example-cases-grid .btn-secondary {
+    display: inline-block;
+    padding: 12px 20px;
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+    border: 1px solid var(--azul-oscuro);
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.example-cases-grid .btn-secondary:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}

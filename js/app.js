@@ -841,6 +841,127 @@ document.addEventListener("DOMContentLoaded", async () => {
     // ========================================
     // 15. ENVIAR FORMULARIO
     // ========================================
+
+    // ========================================
+    // 15. CASOS DE PRUEBA PRECARGADOS
+    // ========================================
+
+    const casosPrueba = {
+
+        bajo: {
+            age: 18,
+            Medu: 1,
+            Fedu: 1,
+            traveltime: 3,
+            studytime: 1,
+            failures: 2,
+            schoolsup: "no",
+            famsup: "no",
+            paid: "no",
+            activities: "no",
+            higher: "yes",
+            internet: "yes",
+            absences: 15,
+            G1: 6,
+            G2: 7
+        },
+
+        medio: {
+            age: 17,
+            Medu: 2,
+            Fedu: 2,
+            traveltime: 2,
+            studytime: 2,
+            failures: 1,
+            schoolsup: "yes",
+            famsup: "yes",
+            paid: "no",
+            activities: "yes",
+            higher: "yes",
+            internet: "yes",
+            absences: 5,
+            G1: 11,
+            G2: 12
+        },
+
+        alto: {
+            age: 17,
+            Medu: 4,
+            Fedu: 4,
+            traveltime: 1,
+            studytime: 4,
+            failures: 0,
+            schoolsup: "no",
+            famsup: "yes",
+            paid: "yes",
+            activities: "yes",
+            higher: "yes",
+            internet: "yes",
+            absences: 1,
+            G1: 16,
+            G2: 17
+        }
+    };
+
+    const botonesEjemplo = document.querySelectorAll(
+        "[data-example]"
+    );
+
+    const mensajeEjemplo = document.getElementById(
+        "mensaje-ejemplo"
+    );
+
+    botonesEjemplo.forEach((boton) => {
+
+        boton.addEventListener("click", () => {
+
+            const tipo = boton.dataset.example;
+            const datosEjemplo = casosPrueba[tipo];
+
+            if (!datosEjemplo) {
+                return;
+            }
+
+            // Cargar los datos en los campos del formulario
+
+            Object.entries(datosEjemplo).forEach(([campo, valor]) => {
+
+                formulario.elements[campo].value = valor;
+
+            });
+
+            // Limpiar el nombre para identificarlo como ejemplo
+
+            document.getElementById(
+                "nombre_estudiante"
+            ).value = `Caso de prueba: ${tipo}`;
+
+            // Limpiar el resultado anterior
+
+            resultado.replaceChildren();
+            resultado.hidden = true;
+
+            // Mostrar mensaje de confirmación
+
+            if (mensajeEjemplo) {
+
+                mensajeEjemplo.textContent =
+                    "Datos del ejemplo cargados correctamente. Pulsa «Analizar rendimiento» para obtener la predicción.";
+
+            }
+
+            formulario.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+        });
+
+    });
+
+    // ========================================
+    // 16. ENVIAR FORMULARIO
+    // ========================================
     formulario.addEventListener("submit", (evento) => {
         evento.preventDefault();
         if (!modeloWeb) {
